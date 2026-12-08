@@ -161,7 +161,7 @@ Application Packaging Requirements
  
 Ryzen AI 1.9.0 beta version 
 
-- Available for download at the `following link <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/ryzen-ai-beta-1.9.0-msi.zip>`_. 
+- Available for download at the `RAI 1.9 Beta <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/ryzen-ai-beta-1.9.0-msi.zip>`_. 
 - This beta version requires updated `NPU driver <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/NPU_329_WHQL_25.20.zip>`_.
 
 
