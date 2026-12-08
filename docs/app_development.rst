@@ -159,8 +159,16 @@ The compiler recommends including pre-compiled versions of INT8 models, but it i
 Application Packaging Requirements
 **********************************
  
-Ryzen AI 1.9.0 beta version is available for download at the `following link <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/ryzen-ai-beta-1.9.0-msi.zip>`_. This beta version requires updated `NPU driver <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/NPU_329_WHQL_25.20.zip>`_.
+Ryzen AI 1.9.0 beta version 
 
+- Available for download at the `RAI 1.9 Beta <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/ryzen-ai-beta-1.9.0-msi.zip>`_. 
+- This beta version requires updated `NPU driver <https://download.amd.com/opendownload/RyzenAI/1.9.0Beta/NPU_329_WHQL_25.20.zip>`_.
+
+
+Ryzen AI 1.9 Prime version
+
+- Updated deployment DLLs for Application Development - `RAI 1.9 Prime <https://download.amd.com/opendownload/RyzenAI/1.9.0/RAI_1.9_Prime.zip>`_
+- These updated DLLs are intended to replace the ones located in the %RYZEN_AI_INSTALLATION_PATH%/deployment folder of the Ryzen AI 1.9 installation tree.
 
 A C++ application built on the Ryzen AI ONNX Runtime must include the following components in its distribution package:
 
